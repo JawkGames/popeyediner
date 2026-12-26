@@ -29,7 +29,7 @@ export const LAYOUT = {
 export const laneY = (i) => LAYOUT.top + i * LAYOUT.gap;
 
 export const C = {
-  surum: '0.01',
+  surum: '0.02',
   lives: 3,
   pour: 0.2, // kâse doldurma süresi (sn)
   fullSpeed: 560, // dolu kâse hızı (px/sn, sola)

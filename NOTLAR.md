@@ -31,4 +31,5 @@ Ana yayıncı hesabı (pub-7983529419004158).
 | Ödüllü geçiş | ca-app-pub-7983529419004158/1195072568 |
 
 ## Sürüm geçmişi
+- v0.02 (2026-12-26): tarayıcıda (raw.githack) ana ekranda kalma düzeltildi: test sunucusu görselleri başka kökenden verdiği için tuval kirleniyor, sahne açılmıyordu; sprite sayfaları artık CORS ile (`crossOrigin`) yükleniyor.
 - v0.01: ilk sürüm, AdMob gerçek kimlikleri. Oyun mantığı Node'da sahte Phaser ile botla denendi (çökme yok, 15 dk); tarayıcıda oynanarak denenmedi.
