@@ -24,10 +24,11 @@ Her 50.000 puanda +1 can. Başlangıç 3 can. Ödüllü reklamla bir kez +1 can 
 ## AdMob
 | Birim | Kimlik |
 |---|---|
-| Uygulama | (boş) |
-| Geçiş | (boş) |
-| Ödüllü | (boş) |
-| Ödüllü geçiş | (boş) |
+Ana yayıncı hesabı (pub-7983529419004158).
+| Uygulama | ca-app-pub-7983529419004158~1634890419 |
+| Geçiş | ca-app-pub-7983529419004158/8008727070 |
+| Ödüllü | ca-app-pub-7983529419004158/8503551091 |
+| Ödüllü geçiş | ca-app-pub-7983529419004158/1195072568 |
 
 ## Sürüm geçmişi
-- v0.01: ilk sürüm. Oyun mantığı Node'da sahte Phaser ile botla denendi (çökme yok, 15 dk); tarayıcıda oynanarak denenmedi.
+- v0.01: ilk sürüm, AdMob gerçek kimlikleri. Oyun mantığı Node'da sahte Phaser ile botla denendi (çökme yok, 15 dk); tarayıcıda oynanarak denenmedi.
